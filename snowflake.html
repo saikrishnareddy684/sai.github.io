@@ -10705,7 +10705,69 @@ let originalQuestions = [
     "answer": 0,
     "time": 35,
     "level": "Hard"
+  },
+  
+  {
+    "q": "Which statement best describes Shared-Disk Architecture?",
+    "options": [
+      "Each node has its own CPU, memory, and storage.",
+      "Multiple compute nodes share the same underlying storage.",
+      "All nodes share the same CPU and memory.",
+      "Each node operates without accessing shared data."
+    ],
+    "answer": 1,
+    "time": 20,
+    "level": "Easy"
+  },
+  {
+    "q": "What is the main characteristic of Shared-Nothing Architecture?",
+    "options": [
+      "All nodes share the same storage and memory.",
+      "Multiple nodes share a single CPU.",
+      "Each node has independent CPU, memory, and storage.",
+      "All nodes execute queries using one shared compute engine."
+    ],
+    "answer": 2,
+    "time": 20,
+    "level": "Easy"
+  },
+  {
+    "q": "Which architecture does Snowflake primarily use?",
+    "options": [
+      "Traditional Shared-Disk Architecture.",
+      "Pure Shared-Nothing Architecture.",
+      "Shared-Memory Architecture.",
+      "Multi-Cluster Shared Data Architecture."
+    ],
+    "answer": 3,
+    "time": 20,
+    "level": "Easy"
+  },
+  {
+    "q": "How does Snowflake combine Shared-Disk and Shared-Nothing architectural concepts?",
+    "options": [
+      "By sharing CPU and memory across all virtual warehouses.",
+      "By maintaining separate copies of all data for each warehouse.",
+      "By using centralized storage with independent compute clusters.",
+      "By requiring all queries to execute on a single server."
+    ],
+    "answer": 2,
+    "time": 30,
+    "level": "Medium"
+  },
+  {
+    "q": "Two Snowflake virtual warehouses execute queries against the same table simultaneously. Which statement is correct?",
+    "options": [
+      "Both warehouses share the same CPU and memory.",
+      "Each warehouse uses independent compute resources while accessing shared data.",
+      "Snowflake duplicates the table for each warehouse.",
+      "One warehouse must finish before the other can execute."
+    ],
+    "answer": 1,
+    "time": 30,
+    "level": "Medium"
   }
+
 
 ];
 
