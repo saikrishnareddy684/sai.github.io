@@ -10767,6 +10767,33 @@ let originalQuestions = [
     "time": 30,
     "level": "Medium"
   }
+  ,
+  
+  {
+    "q": "Snowflake uses a hybrid architecture with shared storage and independent compute resources. Which statement best explains this architecture?",
+    "options": [
+      "Each virtual warehouse maintains its own independent copy of the data",
+      "Multiple virtual warehouses access the same centralized storage while maintaining independent compute resources",
+      "All virtual warehouses share the same CPU and memory resources",
+      "Each virtual warehouse must load data into its local storage before querying"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A company runs ETL jobs, Power BI reports, and ad hoc queries in Snowflake. ETL workloads are consuming significant compute resources and affecting report performance. Which solution best utilizes Snowflake's architecture?",
+    "options": [
+      "Run all workloads using a single large virtual warehouse",
+      "Create separate virtual warehouses for ETL, BI reporting, and ad hoc queries while accessing the same underlying storage",
+      "Create separate copies of all tables for each workload",
+      "Increase the size of the cloud storage"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  }
+
 
 
 ];
