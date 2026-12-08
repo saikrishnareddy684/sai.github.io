@@ -10861,6 +10861,68 @@ let originalQuestions = [
     "time": 25,
     "level": "Easy"
   }
+,
+  
+  {
+    "q": "Where is the Query Result Cache maintained in Snowflake?",
+    "options": [
+      "Compute Layer (Virtual Warehouse)",
+      "Cloud Services Layer",
+      "Cloud Storage Layer",
+      "Local SSD of the client machine"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "For how long does Snowflake retain query results in the persisted Result Cache, provided the results are not invalidated?",
+    "options": [
+      "1 hour",
+      "12 hours",
+      "24 hours",
+      "7 days"
+    ],
+    "answer": 2,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "Where is the Warehouse Data Cache maintained in Snowflake?",
+    "options": [
+      "Cloud Services Layer",
+      "Cloud Storage Layer",
+      "Local SSD of the Virtual Warehouse in the Compute Layer",
+      "Client application memory"
+    ],
+    "answer": 2,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "What happens to the Warehouse Data Cache when a Snowflake Virtual Warehouse is suspended?",
+    "options": [
+      "It is retained permanently",
+      "It is automatically transferred to Cloud Services",
+      "It is dropped and must be rebuilt when the warehouse starts again",
+      "It is retained for 24 hours"
+    ],
+    "answer": 2,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "Which Snowflake cache stores metadata such as table definitions and micro-partition information, helping query optimization?",
+    "options": [
+      "Result Cache",
+      "Metadata Cache",
+      "Warehouse Data Cache",
+      "Query History Cache"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  }
 
 
 
