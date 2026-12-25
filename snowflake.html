@@ -11215,6 +11215,81 @@ let originalQuestions = [
     "time": 25,
     "level": "Medium"
   }
+  ,
+  
+  {
+    "q": "When loading data into Snowflake using the COPY INTO command, which component incurs compute (credit) costs?",
+    "options": [
+      "Internal Stage",
+      "Virtual Warehouse",
+      "File Format",
+      "Database"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "When loading data into a Snowflake table using COPY INTO, which Snowflake component is responsible for storing the actual table data?",
+    "options": [
+      "Virtual Warehouse",
+      "Cloud Services",
+      "Cloud Storage Layer",
+      "Snowflake Stage"
+    ],
+    "answer": 2,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A company uploads CSV files into a Snowflake internal stage but does not execute COPY INTO. Which operation has not yet taken place?",
+    "options": [
+      "File Upload",
+      "Data Loading into the Target Table",
+      "File Compression",
+      "Stage Creation"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "When using COPY INTO to load multiple files from a Snowflake stage, which feature helps Snowflake process files concurrently?",
+    "options": [
+      "Virtual Warehouse Parallel Processing",
+      "Primary Key Constraints",
+      "Time Travel",
+      "Data Sharing"
+    ],
+    "answer": 0,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A Snowflake virtual warehouse is suspended after a COPY INTO operation completes. What happens to the data already loaded into the target table?",
+    "options": [
+      "The loaded data is deleted",
+      "The loaded data becomes inaccessible",
+      "The loaded data remains stored in Snowflake",
+      "The loaded data moves back to the stage"
+    ],
+    "answer": 2,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "Which Snowflake feature helps prevent the same staged file from being loaded repeatedly by COPY INTO under normal load-history conditions?",
+    "options": [
+      "Automatic File Load Metadata Tracking",
+      "Clustering Keys",
+      "Materialized Views",
+      "Search Optimization"
+    ],
+    "answer": 0,
+    "time": 25,
+    "level": "Medium"
+  }
+
 
 
 ];
