@@ -11070,6 +11070,151 @@ let originalQuestions = [
     "time": 25,
     "level": "Medium"
   }
+,
+  {
+    "q": "A banking organization receives customer data from CRM as CSV files. What is the primary responsibility of the Snowflake staging layer?",
+    "options": [
+      "Apply all business transformations",
+      "Store incoming source data with minimal transformation",
+      "Calculate Basel regulatory ratios",
+      "Generate Power BI reports"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A bank receives multiple customer CSV files every day. It wants to preserve all incoming records before applying deduplication and business rules. Which loading approach is most appropriate?",
+    "options": [
+      "Truncate and reload",
+      "Append-only staging",
+      "SCD Type 2 directly in staging",
+      "Overwrite existing customer records"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A customer appears multiple times in the same month's source files with different update timestamps. Where should the latest customer record be identified?",
+    "options": [
+      "Source file generation",
+      "Raw staging layer",
+      "Core transformation layer",
+      "Snowflake virtual warehouse configuration"
+    ],
+    "answer": 2,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A bank receives separate CSV files for customers, loan applications, credit assessments and disbursements. Which approach is generally preferred for organizing the Snowflake staging layer?",
+    "options": [
+      "Store all entities in one common table",
+      "Create separate staging tables for each entity",
+      "Combine all records into a single JSON column",
+      "Create one database for every customer"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "Which Snowflake command is commonly used to load files from an internal or external stage into a table?",
+    "options": [
+      "PUT",
+      "GET",
+      "COPY INTO",
+      "MERGE INTO"
+    ],
+    "answer": 2,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A data engineer wants to upload a local CSV file from their computer to a Snowflake internal stage using SnowSQL or Snowflake CLI. Which command should be used?",
+    "options": [
+      "COPY INTO",
+      "PUT",
+      "MERGE",
+      "INSERT"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A bank receives 800 MB of compressed customer data. Which approach is generally recommended for efficient bulk loading into Snowflake?",
+    "options": [
+      "Load the entire dataset as one extremely large file",
+      "Split the data into appropriately sized compressed files",
+      "Convert the entire file into a SQL stored procedure",
+      "Load each customer individually using INSERT statements"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A Snowflake staging table must preserve incoming customer values exactly as represented in the source CSV, without converting dates or amounts during ingestion. Which column data type strategy is most appropriate?",
+    "options": [
+      "Use VARCHAR for incoming source fields",
+      "Convert every field into NUMBER",
+      "Convert every field into DATE",
+      "Use BOOLEAN for all source fields"
+    ],
+    "answer": 0,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A bank needs to maintain one current customer record while retaining previous versions of changed customer attributes. Which technique is commonly implemented in the data warehouse dimension?",
+    "options": [
+      "SCD Type 1",
+      "SCD Type 2",
+      "TRUNCATE",
+      "COPY INTO"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A customer CSV contains both existing customer IDs and new customer IDs. Which Snowflake SQL command is commonly used in the core layer to update existing records and insert new records?",
+    "options": [
+      "PUT",
+      "COPY INTO",
+      "MERGE",
+      "REMOVE"
+    ],
+    "answer": 2,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A bank receives customer, loan and credit assessment files from different operational systems. What is the primary purpose of maintaining source file name and batch ID in staging tables?",
+    "options": [
+      "Improve dashboard formatting",
+      "Track data lineage and identify the origin of loaded records",
+      "Automatically calculate customer credit scores",
+      "Create primary key constraints"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "Which statement best describes the difference between a Snowflake stage and a staging table?",
+    "options": [
+      "A stage stores files, whereas a staging table stores records loaded from those files",
+      "A stage stores SQL queries, whereas a staging table stores dashboards",
+      "Both are exclusively used for storing metadata",
+      "A staging table uploads files to an external application"
+    ],
+    "answer": 0,
+    "time": 25,
+    "level": "Medium"
+  }
 
 
 ];
