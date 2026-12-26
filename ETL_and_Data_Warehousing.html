@@ -1712,7 +1712,249 @@ let originalQuestions = [
   ],
   "answer": 2,
   "time": 20
-}
+},
+  
+  {
+    "q": "What is the primary objective of data quality in a data warehouse?",
+    "options": [
+      "To increase the number of database tables",
+      "To ensure data is accurate, reliable, and fit for its intended purpose",
+      "To reduce the number of source systems",
+      "To eliminate the need for data transformations"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A bank's customer table contains an incorrect date of birth compared with the verified source document. Which data quality dimension is affected?",
+    "options": [
+      "Completeness",
+      "Timeliness",
+      "Accuracy",
+      "Uniqueness"
+    ],
+    "answer": 2,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A loan application record is missing a mandatory CUSTOMER_ID value. Which data quality dimension is primarily affected?",
+    "options": [
+      "Completeness",
+      "Consistency",
+      "Timeliness",
+      "Accuracy"
+    ],
+    "answer": 0,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A customer has different customer names in the CRM system and the Snowflake customer master table. Which data quality dimension should be investigated?",
+    "options": [
+      "Uniqueness",
+      "Consistency",
+      "Timeliness",
+      "Completeness"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A bank expects loan interest rates to be between 0% and 30%, but a record contains 150%. Which data quality dimension is violated?",
+    "options": [
+      "Accuracy",
+      "Timeliness",
+      "Validity",
+      "Uniqueness"
+    ],
+    "answer": 2,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A customer table contains two active records with the same CUSTOMER_ID, even though each customer should have only one active record. Which data quality dimension is affected?",
+    "options": [
+      "Completeness",
+      "Uniqueness",
+      "Timeliness",
+      "Accuracy"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A bank's daily loan transaction data is expected by 6 AM, but it arrives at 2 PM and delays regulatory reporting. Which data quality dimension is affected?",
+    "options": [
+      "Consistency",
+      "Validity",
+      "Uniqueness",
+      "Timeliness"
+    ],
+    "answer": 3,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "Which data quality dimension ensures that a loan application references an existing customer record?",
+    "options": [
+      "Referential consistency",
+      "Timeliness",
+      "Data freshness",
+      "Data compression"
+    ],
+    "answer": 0,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "Why is data quality particularly important for Basel regulatory reporting?",
+    "options": [
+      "It reduces the number of virtual warehouses",
+      "It ensures reliable risk calculations and regulatory reports",
+      "It automatically increases loan approvals",
+      "It eliminates the need for source systems"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "Which statement best describes the difference between data quality and data integrity?",
+    "options": [
+      "Data quality checks whether data is fit for use, while data integrity focuses on preserving data correctness and protection against corruption",
+      "Data quality and data integrity always mean exactly the same thing",
+      "Data integrity focuses only on dashboard performance",
+      "Data quality focuses only on database security"
+    ],
+    "answer": 0,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "What is the primary responsibility of data governance in an organization?",
+    "options": [
+      "Execute every SQL query",
+      "Define data ownership, policies, standards, and accountability",
+      "Increase warehouse compute capacity",
+      "Automatically remove duplicate records"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A data engineer wants to identify null values, duplicate records, and unusual numeric distributions before transforming incoming customer data. Which activity should be performed?",
+    "options": [
+      "Data profiling",
+      "Data archiving",
+      "Data encryption",
+      "Data sharing"
+    ],
+    "answer": 0,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A Snowflake pipeline must reject loan records where REQUESTED_AMOUNT is zero or negative. What is the most appropriate implementation?",
+    "options": [
+      "Data quality validation using business rules",
+      "Increase virtual warehouse size",
+      "Enable Time Travel",
+      "Create a materialized view"
+    ],
+    "answer": 0,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A source system sends the same loan application multiple times. Which validation helps identify this issue?",
+    "options": [
+      "Null validation",
+      "Duplicate detection using business keys",
+      "Freshness validation",
+      "Data encryption validation"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A Snowflake pipeline successfully loads all records, but the loaded data contains invalid customer IDs and missing mandatory fields. What does this indicate?",
+    "options": [
+      "Successful loading always guarantees good data quality",
+      "Data quality and successful data ingestion are separate concerns",
+      "The virtual warehouse is too small",
+      "Snowflake automatically fixes all invalid records"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "Which approach is most suitable for handling records that fail data quality validations in a banking data pipeline?",
+    "options": [
+      "Delete the entire source file immediately",
+      "Load invalid records into a controlled quarantine or error table for investigation",
+      "Ignore all validation failures",
+      "Replace every invalid value with zero"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A bank wants to ensure that every loan application references a valid customer in its customer master. Which data quality check is most appropriate?",
+    "options": [
+      "Referential integrity check",
+      "File compression check",
+      "Warehouse suspension check",
+      "Timestamp formatting check"
+    ],
+    "answer": 0,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "Which metric would be most useful for monitoring the completeness of mandatory customer data?",
+    "options": [
+      "Percentage of mandatory fields populated",
+      "Number of virtual warehouses created",
+      "Total database storage size",
+      "Number of SQL queries executed"
+    ],
+    "answer": 0,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "A bank notices that the average loan amount suddenly increases ten times compared with previous days. Which data quality technique can help identify this issue?",
+    "options": [
+      "Anomaly detection",
+      "Data encryption",
+      "Data masking",
+      "Time Travel"
+    ],
+    "answer": 0,
+    "time": 25,
+    "level": "Medium"
+  },
+  {
+    "q": "What is the main benefit of implementing data quality checks early in a data pipeline?",
+    "options": [
+      "It eliminates the need for data governance",
+      "It helps identify issues before they affect downstream systems and reports",
+      "It automatically increases data storage capacity",
+      "It prevents all source system failures"
+    ],
+    "answer": 1,
+    "time": 25,
+    "level": "Medium"
+  }
+
 
 
 
